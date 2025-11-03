@@ -1,0 +1,5 @@
+streamlit
+pandas
+catboost
+scikit-learn
+zipfile36
